@@ -6,7 +6,7 @@ scoreboard objectives add reclaimed.version.is_dev dummy
 # Define current version
 scoreboard players set #reclaimed reclaimed.version.release 1
 scoreboard players set #reclaimed reclaimed.version.major 3
-scoreboard players set #reclaimed reclaimed.version.minor 3
+scoreboard players set #reclaimed reclaimed.version.minor 4
 scoreboard players set #reclaimed reclaimed.version.is_dev 0
 
 # Initialize our own pack format
@@ -16,5 +16,5 @@ scoreboard objectives add reclaimed.pack_format.dependency.max dummy
 # Define current pack format for this addon
 scoreboard players set #reclaimed reclaimed.pack_format 9
 # Define dependencies and supported min and max pack formats
-scoreboard players set #reclaimed aspects.pack_format.dependency.min 12
-scoreboard players set #reclaimed aspects.pack_format.dependency.max 12
+scoreboard players set #reclaimed aspects.pack_format.dependency.min 13
+scoreboard players set #reclaimed aspects.pack_format.dependency.max 13
